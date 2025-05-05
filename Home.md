@@ -1,1 +1,1 @@
-Welcome to the etrobocon2024 wiki!
+Welcome to the etrobocon2025 wiki!
