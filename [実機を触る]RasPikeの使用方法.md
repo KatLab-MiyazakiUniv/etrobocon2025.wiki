@@ -1,8 +1,6 @@
 ## はじめに
 RasPikeは、LEGOが提供するSpikeにRasberry Piを搭載したロボットです。
-タイヤのモータや各種センサーと接続しているSpikeを、Rasberry Pi上のetrobo環境から操作します。
-
-本記事では、Rasberry Piやバッテリーに記載されている番号が１のものをロボット１、２のものをロボット２と呼びます。
+タイヤのモータや各種センサーと接続しているSpikeを、Rasberry Piにつないで操作します。
 
 ## RasPikeの起動
 1. バッテリーから伸びているコードをRasberry Piに接続し、Rasberry Piを起動する
