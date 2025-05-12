@@ -6,12 +6,18 @@ RasPikeは、LEGOが提供するSpikeにRasberry Piを搭載したロボット�
 1. バッテリーから伸びているコードをRasberry Piに接続し、Rasberry Piを起動する
 1. (連動して勝手に)Spikeが起動する
 1. Spike前方のディスプレイに黄色の模様が表示される
+<img src ="https://github.com/KatLab-MiyazakiUniv/etrobocon2025/wiki/images/spike_on.jpg" alt="黄色の模様" width="390" height="300">
 
 ## etroboプロジェクトの起動
 1. 真ん中のボタンを長押しすると、3×3の黄色いブロックが表示される
-2. 真ん中のボタンを短押しする
+2. 真ん中のボタンを短押しする  
+このとき、上記の黄色の模様が表示される
 3. ```make start```を実行する
 4. 画面に"**ET**"の文字が表示され、走行体が動き出す
+
+黄色いブロック  
+Spike が停止している時は、この表示になる  
+<img src ="https://github.com/KatLab-MiyazakiUniv/etrobocon2025/wiki/images/spike_off.jpg" alt="黄色ブロック" width="390" height="300">
 
 ## RasPikeへのSSH接続
 Rasberry Piを操作する場合、毎度キーボードやマウスを接続するのは面倒なので、SSH接続を行い操作します。
@@ -100,11 +106,11 @@ $ make start
 ```
 
 ## etrobocon2025の停止
-`Ctrl+C`で停止してください。
+`Ctrl+C`で停止してください。  
+その後、Spikeの中央のボタンを長押しすると、Spikeは停止します。  
+`ps`コマンドでタスクが終了していることも一応確認しておきましょう。  
 
-その後、Spikeの中央のボタンを長押しすると、Spikeは停止します。
-
-`ps`コマンドでタスクが終了していることも一応確認しておきましょう。
+**`Ctrl+C`でプログラムを停止しても、 Spikeを停止しないと走行体は止まらないので注意。**
 
 ## RasPikeの使用終了時にやること
 gitのステージング候補になるような変更をしている場合は、必要ならコミットをするか、そうでないならdiscardしてください。
